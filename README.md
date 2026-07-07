@@ -6,10 +6,15 @@ Open, reusable agent skills and helper scripts.
 
 | Path | Purpose |
 | --- | --- |
-| `scripts/htmlshare.py` | CLI for uploading HTML, Markdown, or text files to a compatible html-sharing-site server. |
-| `skills/upload-html-to-share/` | Codex skill instructions for using the htmlshare CLI safely. |
+| `skills/upload-html-to-share/` | Codex skill and bundled CLI for uploading HTML, Markdown, or text files to a compatible html-sharing-site server. |
 
 ## htmlshare CLI
+
+Each skill is self-contained. To use only this skill:
+
+```bash
+cd skills/upload-html-to-share
+```
 
 Configure with environment variables:
 

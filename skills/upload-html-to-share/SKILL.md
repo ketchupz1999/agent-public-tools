@@ -24,7 +24,7 @@ description: 上传并分享 HTML、TXT 或 Markdown 文件，返回公开可访
 
 ## CLI 入口
 
-优先使用本仓库根目录的 CLI：
+优先使用本 skill 自带的 CLI：
 
 ```bash
 python3 scripts/htmlshare.py ...
@@ -36,7 +36,7 @@ python3 scripts/htmlshare.py ...
 htmlshare ...
 ```
 
-如果当前运行目录不是本仓库根目录，先定位到包含 `scripts/htmlshare.py` 的仓库根目录再执行。
+如果当前运行目录不是 `skills/upload-html-to-share/`，先进入这个 skill 目录再执行，或从仓库根目录运行 `python3 skills/upload-html-to-share/scripts/htmlshare.py ...`。
 
 ## 硬门禁
 
@@ -51,8 +51,6 @@ htmlshare ...
 - 已有 `.md`：直接上传 Markdown；服务端会渲染为阅读页，不要先转 HTML。
 - 已有 `.html`：直接上传 HTML。
 - 只有纯文本：可直接上传 `.txt`；需要结构化阅读时先整理成 Markdown。
-- 用户要“给我一个链接”：上传成功后返回公开 URL，并简短说明标题或 slug。
-- 用户要固定链接：使用 `--slug`，slug 只用字母、数字、下划线、连字符。
 
 ## 最小命令
 
